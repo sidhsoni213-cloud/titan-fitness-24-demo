@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Titan Fitness — Central Illinois' Premier 24/7, 365 Gym | 5 Locations</title>
+  <meta name="description" content="5 Central Illinois 24/7 gyms in Peoria, Washington, Pekin, Morton &amp; Rantoul. Live Les Mills, boxing, childcare, smoothie bar, saunas, and free 1-hour fitness consultation." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&family=Inter:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Header -->
+  <header class="site-header" id="site-header">
+    <div class="container nav-inner">
+      <a href="#top" class="brand-mark" aria-label="Home">
+        <span class="brand-bar" aria-hidden="true"></span>
+        <span class="brand-name" id="brand-name">TITAN FITNESS</span>
+      </a>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="#zones">Facility</a>
+        <a href="#schedule">5 Locations</a>
+        <a href="#pricing">Memberships</a>
+        <a href="#coaches">Team</a>
+      </nav>
+      <div class="nav-actions">
+        <a href="#trial" class="btn btn-primary btn-sm">Free Consult</a>
+        <button type="button" class="menu-toggle" id="menu-toggle" aria-label="Toggle menu">☰</button>
+      </div>
+    </div>
+    <nav class="mobile-drawer" id="mobile-drawer" aria-label="Mobile navigation">
+      <a href="#zones">Facility &amp; Classes</a>
+      <a href="#schedule">5 Locations &amp; Amenities</a>
+      <a href="#pricing">Memberships</a>
+      <a href="#coaches">Team &amp; Programs</a>
+      <a href="#trial">Book Free Consult</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero">
+      <img src="assets/hero.jpg" alt="Modern 24/7 gym interior with squat racks and warm lighting" class="hero-bg" />
+      <div class="hero-scrim" aria-hidden="true"></div>
+      <div class="container hero-content">
+        <p class="hero-location" id="hero-location">5 Locations · Peoria · Washington · Pekin · Morton · Rantoul</p>
+        <h1 id="hero-headline">Train for&#10;Excellence.</h1>
+        <p class="hero-lead" id="hero-subheadline">
+          One keytag opens all 5 Central Illinois 24/7 clubs. Free weights, live Les Mills &amp; boxing classes, childcare, smoothie bar, saunas, and a free 1-hour fitness consultation to start.
+        </p>
+        <div class="hero-ctas">
+          <a href="#trial" class="btn btn-primary" id="hero-cta-primary">Free 1-Hr Consultation</a>
+          <a href="#pricing" class="btn btn-outline-light" id="hero-cta-secondary">View Memberships</a>
+        </div>
+        <div class="hero-meta">
+          <span id="hero-hours">Members: Open 24/7, 365 Days (All 5 Locations)</span>
+          <span id="hero-phone">(309) 000-0000</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Stats Band -->
+    <section class="stats-band" aria-label="Gym highlights">
+      <div class="container">
+        <div class="stats-grid" id="stats-grid"></div>
+      </div>
+    </section>
+
+    <!-- Training Zones -->
+    <section class="section" id="zones">
+      <div class="container">
+        <p class="eyebrow">The Titan Experience</p>
+        <h2 class="section-title">Everything your routine needs—24/7.</h2>
+        <p class="section-subtitle">
+          A culture built to encourage every member to be their best—whether you're brand-new to lifting, chasing a PR, or joining Fit Over 50.
+        </p>
+        <div class="zones-stack" id="zones-stack"></div>
+      </div>
+    </section>
+
+    <!-- Locations, Classes & Amenities Directory -->
+    <section class="section dark-section" id="schedule">
+      <div class="container">
+        <div class="section-head-row">
+          <div>
+            <p class="eyebrow">Directory</p>
+            <h2 class="section-title">5 Illinois locations &amp; classes.</h2>
+            <p class="section-subtitle">Updated addresses across all 5 Central Illinois clubs—including Peoria HQ's move to Townline Rd—plus classes and amenities.</p>
+          </div>
+          <div class="filter-strip" id="schedule-filters" role="group" aria-label="Filter directory"></div>
+        </div>
+        <div class="schedule-table-wrap">
+          <div class="schedule-row head" aria-hidden="true">
+            <div>Club / Type</div>
+            <div>Rating / Info</div>
+            <div>Location or Program</div>
+            <div>Highlights</div>
+            <div>Category</div>
+            <div style="text-align:right">Access</div>
+          </div>
+          <div id="schedule-body"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Memberships -->
+    <section class="section" id="pricing">
+      <div class="container">
+        <div class="section-head-row">
+          <div>
+            <p class="eyebrow">Memberships &amp; Quick Start</p>
+            <h2 class="section-title">Flexible plans for every goal.</h2>
+            <p class="section-subtitle">No payment required until your first day at the gym. Freeze up to 3 months anytime, or grab a $10 guest pass during staffed hours.</p>
+          </div>
+          <div>
+            <div class="billing-toggle" role="group" aria-label="Agreement option">
+              <button type="button" class="billing-btn active" id="bill-monthly">Monthly</button>
+              <button type="button" class="billing-btn" id="bill-annual">12-Mo Rate</button>
+            </div>
+            <span class="discount-tag" id="annual-discount-note">Save over $120/yr on 12-mo plan</span>
+          </div>
+        </div>
+        <div class="pricing-grid" id="pricing-grid"></div>
+      </div>
+    </section>
+
+    <!-- Goal / BMI Calculator Lead Magnet (Imperial) -->
+    <section class="section alt-section" id="calculator">
+      <div class="container calc-layout">
+        <div>
+          <p class="eyebrow">Quick Check</p>
+          <h2 class="section-title">Not sure where to start?</h2>
+          <p class="section-subtitle">
+            Plug in your height, weight, and main goal for an instant starting game plan—then claim your free 1-hour consultation at your nearest Titan Fitness club.
+          </p>
+        </div>
+        <div class="calc-card">
+          <div class="field-grid">
+            <div class="field">
+              <label for="calc-height">Height (inches)</label>
+              <input type="number" id="calc-height" value="68" min="48" max="90" />
+            </div>
+            <div class="field">
+              <label for="calc-weight">Weight (lbs)</label>
+              <input type="number" id="calc-weight" value="175" min="80" max="480" />
+            </div>
+          </div>
+          <div class="field">
+            <label for="calc-goal">Primary Goal</label>
+            <select id="calc-goal">
+              <option value="Build Strength & Muscle">Build Strength &amp; Muscle</option>
+              <option value="Fat Loss & Cardio Fitness">Fat Loss &amp; Cardio Fitness</option>
+              <option value="Group Classes & Energy">Group Classes &amp; Energy</option>
+              <option value="Mobility & Fit Over 50">Mobility &amp; Fit Over 50</option>
+            </select>
+          </div>
+          <button type="button" class="btn btn-outline-dark btn-block" id="calc-btn">Update My Estimate</button>
+          <div class="calc-result">
+            <div class="calc-result-top">
+              <span class="calc-bmi" id="calc-bmi-val">26.6</span>
+              <span class="calc-tag" id="calc-bmi-tag">Recomp / Fat Loss Focus</span>
+            </div>
+            <p class="calc-note" id="calc-rec-text">Goal: Build Strength &amp; Muscle. Start with your free 1-hour trainer consultation.</p>
+            <a href="#trial" class="btn btn-primary btn-sm" id="calc-wa-link">
+              Claim Free 1-Hr Consult →
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Team & Programs -->
+    <section class="section" id="coaches">
+      <div class="container">
+        <p class="eyebrow">Leadership &amp; Support</p>
+        <h2 class="section-title">Built by Central Illinois locals.</h2>
+        <p class="section-subtitle">Supporting Peoria, Washington, Pekin, Morton &amp; Rantoul since 2010—with coaches, senior programs, and hero discounts.</p>
+        <div class="three-col" id="coaches-grid"></div>
+      </div>
+    </section>
+
+    <!-- Reviews -->
+    <section class="section dark-section" id="reviews">
+      <div class="container">
+        <p class="eyebrow">Member Voices</p>
+        <h2 class="section-title">Trusted across 5 Illinois communities.</h2>
+        <div class="three-col" id="reviews-grid"></div>
+      </div>
+    </section>
+
+    <!-- Free Consult / Tour Form -->
+    <section class="section" id="trial">
+      <div class="container trial-grid">
+        <div>
+          <p class="eyebrow">Get Started</p>
+          <h2 class="section-title">Claim your free 1-hour consultation.</h2>
+          <p class="section-subtitle">
+            Pick your nearest location below to schedule a tour, check Bronze/Silver rates, or book the $110 Quick Start PT package. Zero payment required until Day 1.
+          </p>
+          <div class="contact-list">
+            <div>
+              <div class="contact-item-label">Headquarters (Peoria)</div>
+              <div class="contact-item-val" id="contact-address"></div>
+              <a href="#" id="contact-map-link" target="_blank" rel="noopener noreferrer" style="color:var(--accent);font-size:0.84rem;font-weight:700;">Open in Google Maps →</a>
+            </div>
+            <div>
+              <div class="contact-item-label">Club Hours</div>
+              <div class="contact-item-val" id="contact-hours-week"></div>
+              <div style="font-size:0.9rem;color:var(--ink-muted)" id="contact-hours-sun"></div>
+            </div>
+            <div>
+              <div class="contact-item-label">Phone &amp; Ownership</div>
+              <div class="contact-item-val">
+                <a href="#" id="contact-phone-link"><span id="contact-phone"></span></a>
+              </div>
+              <div style="font-size:0.9rem;color:var(--ink-muted)" id="contact-instagram"></div>
+            </div>
+          </div>
+        </div>
+
+        <form class="trial-form-card" id="trial-form">
+          <h3>Book Tour / Free Consult</h3>
+          <p class="form-hint">Choose your home club—our team will follow up to confirm your time and exact local rate.</p>
+          <div class="field">
+            <label for="trial-name">Full Name</label>
+            <input type="text" id="trial-name" placeholder="e.g. Taylor Brooks" required />
+          </div>
+          <div class="field">
+            <label for="trial-phone">Mobile Number</label>
+            <input type="tel" id="trial-phone" placeholder="e.g. (309) 000-0000" required />
+          </div>
+          <div class="field-grid">
+            <div class="field">
+              <label for="trial-goal">Preferred Club</label>
+              <select id="trial-goal">
+                <option value="Peoria (Townline Rd)">Peoria (Townline Rd)</option>
+                <option value="Washington (Sunnyland Plaza)">Washington</option>
+                <option value="Pekin (Griffin Ave)">Pekin</option>
+                <option value="Morton (N Main St)">Morton</option>
+                <option value="Rantoul (E Grove Ave)">Rantoul</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="trial-slot">Best Time to Visit</label>
+              <select id="trial-slot">
+                <option value="Morning (7 AM – 12 PM)">Morning (7 AM – 12 PM)</option>
+                <option value="Afternoon (12 PM – 5 PM)">Afternoon (12 PM – 5 PM)</option>
+                <option value="Evening (5 PM – 8 PM)">Evening (5 PM – 8 PM)</option>
+              </select>
+            </div>
+          </div>
+          <div class="field">
+            <label for="trial-plan">Interested In</label>
+            <select id="trial-plan">
+              <option value="Free 1-Hour Consultation">Free 1-Hour Consultation</option>
+              <option value="Bronze Plan">Bronze Plan (24/7 Access)</option>
+              <option value="Silver Plan">Silver Plan (24/7 + Classes)</option>
+              <option value="Quick Start PT">Quick Start PT ($110 / 3 Sessions)</option>
+              <option value="SilverSneakers / Renew Active / Tivity">SilverSneakers / Renew Active / Tivity</option>
+              <option value="$10 Day / Guest Pass">$10 Day / Guest Pass</option>
+            </select>
+          </div>
+          <button type="submit" class="btn btn-primary btn-block">Request My Free Consult →</button>
+          <p class="form-status" id="form-status">No payment required until your first day at the gym.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="brand-mark">
+        <span class="brand-bar" aria-hidden="true"></span>
+        <span class="brand-name" id="footer-brand">TITAN FITNESS</span>
+      </div>
+      <div id="footer-note">© 2026 Titan Fitness · Central Illinois.</div>
+    </div>
+  </footer>
+
+  <a href="#trial" class="wa-float" id="wa-float-btn" style="background:var(--accent);" aria-label="Book Free Consult">
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+    </svg>
+    <span class="wa-label">Free Consult</span>
+  </a>
+
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
